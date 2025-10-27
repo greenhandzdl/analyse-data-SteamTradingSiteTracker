@@ -209,3 +209,6 @@ __marimo__/
 # TestFile
 temp/
 output/
+
+# PyCharm
+.idea/
