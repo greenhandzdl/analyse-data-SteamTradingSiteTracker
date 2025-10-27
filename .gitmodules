@@ -1,3 +1,4 @@
 [submodule "crawl-SteamTradingSiteTracker"]
 	path = crawl-SteamTradingSiteTracker
 	url = https://github.com/greenhandzdl/crawl-SteamTradingSiteTracker
+	branch = main
